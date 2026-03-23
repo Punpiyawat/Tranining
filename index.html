@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การพัฒนาศักยภาพพนักงาน - Connect Group</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #f8fafc;
+        }
+        .gradient-dark {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .internal-accent {
+            background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+        }
+        .external-accent {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .transition-all-300 {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <!-- Navigation -->
+    <nav class="gradient-dark text-white py-4 px-6 sticky top-0 z-50 border-b border-white/10 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="font-bold text-xl tracking-wider">CONNECT GROUP</div>
+            <div class="flex space-x-6 text-sm uppercase tracking-widest font-light">
+                <a href="#training" class="hover:text-cyan-400 transition-colors">ประเภทการอบรม</a>
+                <a href="#budget" class="hover:text-cyan-400 transition-colors">งบประมาณพัฒนา</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="gradient-dark text-white py-20 px-4 text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+        <div class="relative z-10">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight text-white">นโยบายการพัฒนาศักยภาพพนักงาน</h1>
+            <div class="h-1.5 w-32 bg-cyan-400 mx-auto mb-6 rounded-full"></div>
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto font-light leading-relaxed">
+                Connect Group สนับสนุนการเรียนรู้ผ่านการอบรมภายนอก <br> เพื่อส่งเสริมการเติบโตอย่างยั่งยืนของพนักงานทุกคน
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-6 md:p-12 -mt-12 relative z-20">
+        
+        <!-- SECTION: TRAINING TYPES -->
+        <section id="training" class="mb-20">
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Internal Training -->
+                <div class="bg-white rounded-[2rem] overflow-hidden card-shadow transition-all-300 card-hover border border-slate-100">
+                    <div class="internal-accent p-8 text-white">
+                        <div class="flex justify-between items-center">
+                            <h2 class="text-2xl font-bold">การอบรมภายใน</h2>
+                            <span class="text-3xl">🏢</span>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-2 h-2 mt-2 rounded-full bg-blue-500"></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800">In-house Workshops</h3>
+                                <p class="text-sm text-slate-500">เวิร์กช็อปทักษะเฉพาะทางที่ออกแบบเพื่อทีมโดยเฉพาะ</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-2 h-2 mt-2 rounded-full bg-blue-500"></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800">Peer Learning / Session สั้น</h3>
+                                <p class="text-sm text-slate-500">การนำความรู้หลังการอบรมมาถ่ายทอดต่อในทีมหรือทำสรุป 1 หน้า</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- External Training -->
+                <div class="bg-white rounded-[2rem] overflow-hidden card-shadow transition-all-300 card-hover border border-slate-100">
+                    <div class="external-accent p-8 text-white">
+                        <div class="flex justify-between items-center">
+                            <h2 class="text-2xl font-bold">การอบรมภายนอก</h2>
+                            <span class="text-3xl">🌏</span>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-2 h-2 mt-2 rounded-full bg-emerald-500"></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800">Public Programs</h3>
+                                <p class="text-sm text-slate-500">หลักสูตรระดับสูงหรือหลักสูตรเฉพาะทางจากสถาบันภายนอก</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-2 h-2 mt-2 rounded-full bg-emerald-500"></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800">Certifications</h3>
+                                <p class="text-sm text-slate-500">การสอบใบรับรองวิชาชีพที่เกี่ยวข้องกับสายงานโดยตรง</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: BUDGET DETAILS -->
+        <section id="budget" class="mb-12">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-slate-800 mb-2">งบประมาณการพัฒนา 2 ประเภท</h2>
+                <div class="h-1 w-20 bg-orange-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-10">
+                <!-- 1. Core Learning Budget -->
+                <div class="bg-white rounded-[2.5rem] overflow-hidden border border-slate-200 card-shadow flex flex-col">
+                    <div class="bg-orange-500 p-8 text-white">
+                        <h3 class="text-2xl font-bold">1. งบพัฒนาเชิงพื้นฐาน</h3>
+                        <p class="text-orange-100 font-light">(Core Learning Budget)</p>
+                    </div>
+                    <div class="p-8 flex-1 space-y-6">
+                        <div class="bg-orange-50 p-5 rounded-2xl border border-orange-100">
+                            <div class="text-orange-700 font-bold text-lg mb-1">5,000 บาท / คน / ปี</div>
+                            <p class="text-xs text-orange-600 font-light">*คำนวณตามจำนวนพนักงานระดับอาวุโสขึ้นไปในแผนก</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-slate-800 flex items-center mb-3">
+                                <span class="bg-orange-100 p-1 rounded mr-2">🎯</span> วัตถุประสงค์และลักษณะ
+                            </h4>
+                            <ul class="text-sm text-slate-600 space-y-2 ml-4 list-disc">
+                                <li>ส่งเสริมทักษะจำเป็นในสายงาน (เช่น Excel, Communication)</li>
+                                <li>อัปเดตความรู้ กระบวนการทำงาน หรือข่าวสารสายงาน</li>
+                                <li>สามารถจัดสรรงบให้ทั้งแผนกหรือผู้ที่เหมาะสมได้</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                            <h4 class="font-bold text-slate-800 text-sm mb-4">กระบวนการอนุมัติ (ภายใน 15 วัน)</h4>
+                            <div class="flex items-center text-[10px] md:text-xs">
+                                <div class="flex-1 text-center">
+                                    <div class="w-8 h-8 bg-slate-800 text-white rounded-full flex items-center justify-center mx-auto mb-2 font-bold">1</div>
+                                    หัวหน้าส่งข้อมูลหลักสูตรให้ HR
+                                </div>
+                                <div class="w-4 border-t border-slate-300 mx-2"></div>
+                                <div class="flex-1 text-center">
+                                    <div class="w-8 h-8 bg-slate-800 text-white rounded-full flex items-center justify-center mx-auto mb-2 font-bold">2</div>
+                                    HR ตรวจสอบความเหมาะสม
+                                </div>
+                                <div class="w-4 border-t border-slate-300 mx-2"></div>
+                                <div class="flex-1 text-center font-bold text-emerald-600">
+                                    <div class="w-8 h-8 bg-emerald-500 text-white rounded-full flex items-center justify-center mx-auto mb-2 font-bold">3</div>
+                                    หัวหน้า + HR อนุมัติร่วมกัน
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-[11px] text-slate-400 bg-slate-50 p-3 rounded-lg border-l-4 border-slate-300 italic">
+                            หมายเหตุ: กรณีค่าใช้จ่าย > 5,000 บาท/ครั้ง ให้ส่งข้อมูลเพิ่มเติมให้ HR พิจารณาเป็นพิเศษร่วมกับฝ่ายบริหาร
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Strategic Learning Fund -->
+                <div class="bg-slate-900 rounded-[2.5rem] overflow-hidden shadow-2xl flex flex-col">
+                    <div class="bg-blue-600 p-8 text-white">
+                        <h3 class="text-2xl font-bold">2. งบพัฒนาเชิงกลยุทธ์</h3>
+                        <p class="text-blue-200 font-light">(Strategic Learning Fund)</p>
+                    </div>
+                    <div class="p-8 flex-1 space-y-6">
+                        <div class="bg-white/5 p-5 rounded-2xl border border-white/10">
+                            <div class="text-blue-400 font-bold text-lg mb-1">พิจารณาตามความเหมาะสม</div>
+                            <p class="text-xs text-slate-400 font-light">*ไม่มีเพดานค่าอบรมตายตัว เน้นผลลัพธ์เชิงกลยุทธ์</p>
+                        </div>
+
+                        <div class="text-white">
+                            <h4 class="font-bold flex items-center mb-3">
+                                <span class="bg-blue-900/50 p-1 rounded mr-2">🚀</span> วัตถุประสงค์และลักษณะ
+                            </h4>
+                            <ul class="text-sm text-slate-400 space-y-2 ml-4 list-disc">
+                                <li>หลักสูตรเฉพาะทาง ระดับสูง หรือมูลค่าสูง</li>
+                                <li>รองรับโปรเจกต์ใหม่ หรือกลยุทธ์บริษัท (เพิ่มประสิทธิภาพ/ลดต้นทุน)</li>
+                                <li>รับแจ้งความประสงค์: <span class="text-blue-400">ม.ค., เม.ย., ก.ค., ก.ย.</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                            <h4 class="font-bold text-blue-300 text-sm mb-4">การนำเสนอ Proposal (ล่วงหน้า 1 เดือน)</h4>
+                            <div class="grid grid-cols-2 gap-3 text-[10px] text-slate-300">
+                                <div class="bg-white/5 p-2 rounded border border-white/5">✓ รายละเอียดหลักสูตร</div>
+                                <div class="bg-white/5 p-2 rounded border border-white/5">✓ เป้าหมาย & ผลลัพธ์</div>
+                                <div class="bg-white/5 p-2 rounded border border-white/5">✓ แผนการนำไปใช้</div>
+                                <div class="bg-white/5 p-2 rounded border border-white/5">✓ งบประมาณที่ต้องการ</div>
+                            </div>
+                        </div>
+
+                        <div class="text-[11px] text-slate-500 italic p-3 border-l-4 border-blue-600 bg-white/5 rounded-lg leading-relaxed">
+                            หลังอบรม 1 เดือน: ผู้เข้าอบรมต้องจัดทำ Knowledge Sharing หรือ Mini Project เพื่อส่งต่องาน
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Terms -->
+            <div class="mt-12 bg-red-50 rounded-[2rem] p-8 border border-red-100 flex flex-col md:flex-row items-center gap-6">
+                <div class="bg-red-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shrink-0">⚠️</div>
+                <div class="flex-1">
+                    <h4 class="text-lg font-bold text-red-800 mb-2">เงื่อนไขเพิ่มเติม (Important Terms)</h4>
+                    <ul class="text-sm text-red-700 space-y-1 list-disc ml-5">
+                        <li><strong>การยกเลิก:</strong> หากยกเลิกโดยไม่แจ้งล่วงหน้าหรือไม่มีเหตุสมควร บริษัทขอสงวนสิทธิ์ในการพิจารณาอบรมในครั้งถัดไป</li>
+                        <li><strong>การยกยอดงบ:</strong> งบประมาณตั้งไว้เป็นรายปี <span class="underline">ไม่สามารถยกยอดไปยังปีถัดไปได้</span></li>
+                    </ul>
+                </div>
+                <div class="shrink-0">
+                    <button class="bg-slate-800 text-white px-6 py-2 rounded-full text-xs font-bold hover:bg-slate-700 transition-colors">อ่านระเบียบฉบับเต็ม</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="mt-20 border-t border-slate-200 pt-10 text-center">
+            <p class="text-slate-400 text-xs">© 2026 Connect Group | Learning & Development Portal</p>
+        </footer>
+    </main>
+
+</body>
+</html>
